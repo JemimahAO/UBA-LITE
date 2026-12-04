@@ -1,6 +1,7 @@
 # JIREH UBA-LITE: Lightweight User Behavior Analytics for Insider Threat Detection
 
 > A production-ready insider threat detection system using machine learning to identify anomalous user behavior patterns.
+# Demo : https://uba-lite.onrender.com
 
 ## Overview
 
